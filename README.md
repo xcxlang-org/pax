@@ -23,7 +23,7 @@ pinned; use `xcx pax add <package>@<version>` to change a pinned requirement.
 ## Publishing
 
 Run `xcx pax pack` in this directory and attach the resulting
-`pax-pax-1.0.0.zip` to the `v1.0.0` GitHub release in `xcx/pax`.
+`pax-pax-1.0.0.zip` to the `v1.0.0` GitHub release in `xcxlang-org/pax`.
 Run `xcx pax publish --dry-run` to review the metadata, then
 `xcx pax publish` with a registry account authorized for that repository.
 
